@@ -1,0 +1,6 @@
+{
+  "name": "Aero Weather",
+  "description": "A stunning, premium weather application featuring dynamic animated physics backgrounds, glassmorphism UI, interactive charts, and intelligent global city search powered by Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

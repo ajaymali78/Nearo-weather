@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Golden Sun Core -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M38,38m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+
+    <!-- Sunrays -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M38,18 L38,12" />
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M38,58 L38,64" />
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M18,38 L12,38" />
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M58,38 L64,38" />
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,24 L19,19" />
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M52,52 L57,57" />
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M52,24 L57,19" />
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,52 L19,57" />
+
+    <!-- Soft Cloud Layer (Overlapping foreground) -->
+    <!-- Base center surrounding (62, 58) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,68h28c6.6,0 12,-5.4 12,-12s-5.4,-12 -12,-12c-0.8,0 -1.6,0.1 -2.3,0.3C72.1,38.6 66.4,34 59.9,34c-7.9,0 -14.6,5.6 -16.1,13.1C42.8,47 41.9,47 41,47c-5.5,0 -10,4.5 -10,10S35.5,68 41,68h7z" />
+
+    <!-- Soft Blue Raindrops beneath -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M46,74a1.5,2.5 15,0 0,-1.5 2.5a1.5,2.5 15,0 0,1.5 -2.5" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M58,74a1.5,2.5 15,0 0,-1.5 2.5a1.5,2.5 15,0 0,1.5 -2.5" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M70,74a1.5,2.5 15,0 0,-1.5 2.5a1.5,2.5 15,0 0,1.5 -2.5" />
+
+</vector>
